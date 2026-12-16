@@ -1,0 +1,10 @@
+{
+  "budget": 1000,
+  "packCredits": 1200,
+  "packUsd": 60,
+  "shots": [
+    { "name": "Opening shot", "seconds": 5, "versions": 2, "attempts": 3, "credits": 40 },
+    { "name": "Product detail", "seconds": 10, "versions": 3, "attempts": 2, "credits": 80 },
+    { "name": "Closing shot", "seconds": 5, "versions": 1, "attempts": 2, "credits": 40 }
+  ]
+}
